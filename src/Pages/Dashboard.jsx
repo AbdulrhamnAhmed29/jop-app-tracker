@@ -16,7 +16,7 @@ export default function Dashboard() {
                     <p className="text-white">No jobs added yet.</p>
 
                 </div>) : (
-                <table className="min-w-full border border-gray-200 shadow-md rounded-lg overflow-hidden">
+                <table className="min-w-full border border-gray-200 shadow-md rounded-lg overflow-hidden mx-auto">
                     <thead className="bg-stone-900 text-amber-100">
                         <tr>
                             <th className="px-4 py-2 text-left">Title</th>

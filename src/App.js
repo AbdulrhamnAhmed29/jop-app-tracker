@@ -21,6 +21,7 @@ export default function App() {
             <Route path="/" element={<Dashboard />} />
             <Route path="/add" element={<AddJob />} />
             <Route path="/edit/:id" element={<AddJob />} />
+
             <Route path="/job/:id" element={<JobDetails />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
