@@ -1,0 +1,14 @@
+src/
+ ┣ components/
+ ┃ ┣ JobCard.jsx        → كارت لعرض بيانات الوظيفة في الـ Dashboard
+ ┃ ┣ JobForm.jsx        → الفورم المشترك للإضافة والتعديل
+ ┃ ┗ Navbar.jsx         → شريط تنقل بسيط
+ ┣ context/
+ ┃ ┗ JobContext.jsx     → إدارة الحالة + LocalStorage
+ ┣ pages/
+ ┃ ┣ Dashboard.jsx
+ ┃ ┣ AddJob.jsx
+ ┃ ┣ JobDetails.jsx
+ ┃ ┗ NotFound.jsx
+ ┣ App.jsx              → يحتوي على Router
+ ┗ index.js
